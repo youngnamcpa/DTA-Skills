@@ -1,0 +1,17 @@
+{
+  "meta": {"company": "가상 중소(주)", "standard": "KGAAP", "unit": "천원", "note_no": "18", "sme_special": true,
+           "_source": "시험 사례 6: 일반기업회계기준 제31장 중소기업 특례(법인세비용 = 납부할 법인세)"},
+  "tax_rates": {"deferred": {"default": 0.198}},
+  "periods": [{
+    "label": "당기", "year": 2026, "pretax_income": 1000000,
+    "tax_adjustments": [
+      {"name": "대손충당금 한도초과", "type": "손금불산입", "disposition": "유보", "amount": 50000, "reserve_item": "대손충당금"},
+      {"name": "기업업무추진비 한도초과", "type": "손금불산입", "disposition": "기타사외유출", "amount": 30000}
+    ],
+    "tax_computation": {"nol_limit_ratio": 1.0},
+    "reserve_items": [
+      {"name": "대손충당금", "bs_account": "매출채권", "opening": 0, "increase": 50000, "reversal_schedule": {"2027": 50000}, "opening_dt": 0}
+    ],
+    "recoverability": {"method": "full"}
+  }]
+}

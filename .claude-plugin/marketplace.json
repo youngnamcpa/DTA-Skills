@@ -1,0 +1,16 @@
+{
+  "name": "dta-skills",
+  "owner": {"name": "김영남"},
+  "metadata": {
+    "description": "법인세 주석·이연법인세 스킬 (독자용)",
+    "pluginRoot": "."
+  },
+  "plugins": [
+    {
+      "name": "dta-skills",
+      "source": "./",
+      "description": "이연법인세 워킹파일과 법인세 주석 초안 작성·검증. 독자용.",
+      "version": "1.2.0"
+    }
+  ]
+}

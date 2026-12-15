@@ -1,0 +1,41 @@
+# 넘기면 안 되는 것을 막는다.
+# 주의: '#' 은 줄 맨 앞에서만 주석이다. 패턴 뒤에 설명을 붙이지 않는다.
+
+# 이름 목록·키 (저장소 밖에 두지만 실수로 복사돼도 막는다)
+*scrub_names*
+스크럽이름.txt
+.dart_key
+dart_key.txt
+.env
+
+# 회사 자료·산출물은 확장자로 막는다. 자료/ 의 가상회사 실습자료와 빈 양식만 예외
+*.xlsx
+*.xlsm
+*.xls
+*.xlsb
+*.docx
+*.pdf
+*.csv
+*.zip
+!자료/*.xlsx
+!자료/*.docx
+!자료/클로드스킬_법인세-주석.zip
+!skills/법인세-주석/assets/*.xlsx
+
+# 엔진 작업 파일 (회사 계정명·금액이 들어간다). examples/ 의 가상회사 입력만 남긴다
+input*.json
+forms*.json
+!skills/법인세-주석/examples/*.json
+!tests/fixtures/*.json
+!tests/fixtures/**/*.json
+out/
+_out/
+_work/
+
+# 부산물
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+*.bak
+.venv/

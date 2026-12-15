@@ -1,0 +1,21 @@
+{
+  "meta": {"company": "가상 일반기업 가람(주)", "standard": "KGAAP", "unit": "천원", "note_no": "20",
+           "_source": "시험 사례 1: 일반기업회계기준, 이월결손금 전액 사용, 세율 인상 재측정, 기부금 없음"},
+  "tax_rates": {"deferred": {"expected_taxable_income": {"default": 1000000}}},
+  "periods": [{
+    "label": "당기", "year": 2026, "pretax_income": 1000000,
+    "tax_adjustments": [
+      {"name": "대손충당금 한도초과", "type": "손금불산입", "disposition": "유보", "amount": 50000, "reserve_item": "대손충당금"},
+      {"name": "전기 대손충당금 한도초과 추인", "type": "손금산입", "disposition": "△유보", "amount": 40000, "reserve_item": "대손충당금"},
+      {"name": "기업업무추진비 한도초과", "type": "손금불산입", "disposition": "기타사외유출", "amount": 30000}
+    ],
+    "tax_computation": {"nol_limit_ratio": 0.8, "prepaid": {"interim": 10000}},
+    "reserve_items": [
+      {"name": "대손충당금", "bs_account": "매출채권", "opening": 40000, "decrease": 40000, "increase": 50000,
+       "reversal_schedule": {"2027": 50000}, "classification": "유동", "opening_dt": 7480, "opening_rate": 0.187}
+    ],
+    "loss_carryforwards": [{"year_incurred": 2024, "opening": 800000, "expiry_year": 2039}],
+    "nol_opening_dt": 149600,
+    "recoverability": {"method": "full"}
+  }]
+}

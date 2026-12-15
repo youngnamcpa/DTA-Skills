@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "company": "Shonan_Red",
+  "standard": "KIFRS",
+  "unit": "천원",
+  "consolidated": false
+ },
+ "tax_rates": {
+  "current": {
+   "flat": 0.3062
+  },
+  "deferred": {
+   "by_year": {
+    "2026": 0.3062
+   },
+   "default": 0.3152
+  }
+ },
+ "periods": [
+  {
+   "label": "당기",
+   "year": 2026,
+   "pretax_income": 1500000,
+   "tax_adjustments": [
+    {
+     "name": "상여충당금(당기)",
+     "type": "손금불산입",
+     "disposition": "유보",
+     "amount": 180000,
+     "reserve_item": "상여충당금"
+    },
+    {
+     "name": "상여충당금(전기)",
+     "type": "손금산입",
+     "disposition": "△유보",
+     "amount": 150000,
+     "reserve_item": "상여충당금"
+    },
+    {
+     "name": "퇴직급여충당부채(당기)",
+     "type": "손금불산입",
+     "disposition": "유보",
+     "amount": 430000,
+     "reserve_item": "퇴직급여충당부채"
+    },
+    {
+     "name": "퇴직급여충당부채(전기)",
+     "type": "손금산입",
+     "disposition": "△유보",
+     "amount": 400000,
+     "reserve_item": "퇴직급여충당부채"
+    },
+    {
+     "name": "감가상각비 한도초과(당기)",
+     "type": "손금불산입",
+     "disposition": "유보",
+     "amount": 230000,
+     "reserve_item": "감가상각비 한도초과"
+    },
+    {
+     "name": "감가상각비 한도초과(전기)",
+     "type": "손금산입",
+     "disposition": "△유보",
+     "amount": 200000,
+     "reserve_item": "감가상각비 한도초과"
+    },
+    {
+     "name": "교제비 손금불산입",
+     "type": "손금불산입",
+     "disposition": "기타사외유출",
+     "amount": 50000
+    }
+   ],
+   "tax_computation": {
+    "nol_limit_ratio": 1.0
+   },
+   "reserve_items": [
+    {
+     "name": "상여충당금",
+     "opening": 150000,
+     "decrease": 150000,
+     "increase": 180000,
+     "reversal_schedule": {
+      "2027": 180000
+     },
+     "classification": "비유동",
+     "opening_dt": 45930,
+     "opening_rate": 0.3062
+    },
+    {
+     "name": "퇴직급여충당부채",
+     "opening": 400000,
+     "decrease": 400000,
+     "increase": 430000,
+     "reversal_schedule": {
+      "later": 430000
+     },
+     "classification": "비유동",
+     "opening_dt": 126080,
+     "opening_rate": 0.3152
+    },
+    {
+     "name": "감가상각비 한도초과",
+     "opening": 200000,
+     "decrease": 200000,
+     "increase": 230000,
+     "reversal_schedule": {
+      "later": 230000
+     },
+     "classification": "비유동",
+     "opening_dt": 63040,
+     "opening_rate": 0.3152
+    }
+   ],
+   "recoverability": {
+    "method": "full"
+   },
+   "reported": {
+    "income_tax_expense": 472450,
+    "net_deferred_tax": 264768
+   }
+  }
+ ]
+}

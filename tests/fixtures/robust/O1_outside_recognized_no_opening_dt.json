@@ -1,0 +1,192 @@
+{
+ "meta": {
+  "company": "샘플주식회사",
+  "standard": "KIFRS",
+  "unit": "백만원",
+  "note_no": "23",
+  "consolidated": false,
+  "pillar2": false,
+  "_source": "스킬 동작 확인용 가상 사례 (2026 누진세율 + 지방세, FVOCI, 자기주식처분이익, R&D 세액공제, 세율변경, outside basis 미인식)"
+ },
+ "tax_rates": {
+  "current": {
+   "brackets": [
+    [
+     200000000,
+     0.1
+    ],
+    [
+     20000000000,
+     0.2
+    ],
+    [
+     300000000000,
+     0.22
+    ],
+    [
+     null,
+     0.25
+    ]
+   ],
+   "local_tax": "auto"
+  },
+  "deferred": {
+   "expected_taxable_income": {
+    "default": 10000
+   }
+  }
+ },
+ "periods": [
+  {
+   "label": "당기",
+   "year": 2026,
+   "pretax_income": 10000,
+   "tax_adjustments": [
+    {
+     "name": "기업업무추진비 한도초과",
+     "type": "손금불산입",
+     "disposition": "기타사외유출",
+     "amount": 200
+    },
+    {
+     "name": "전기 대손충당금 한도초과 추인",
+     "type": "손금산입",
+     "disposition": "△유보",
+     "amount": 500
+    },
+    {
+     "name": "대손충당금 한도초과",
+     "type": "손금불산입",
+     "disposition": "유보",
+     "amount": 300
+    },
+    {
+     "name": "감가상각비 한도초과",
+     "type": "손금불산입",
+     "disposition": "유보",
+     "amount": 400
+    },
+    {
+     "name": "전기 미수수익",
+     "type": "익금산입",
+     "disposition": "유보",
+     "amount": 80
+    },
+    {
+     "name": "미수수익",
+     "type": "익금불산입",
+     "disposition": "△유보",
+     "amount": 100
+    },
+    {
+     "name": "수입배당금 익금불산입",
+     "type": "익금불산입",
+     "disposition": "기타",
+     "amount": 150,
+     "pl_permanent": true
+    },
+    {
+     "name": "FVOCI 평가이익(자본 계상분)",
+     "type": "익금산입",
+     "disposition": "기타",
+     "amount": 500,
+     "equity_item": "FVOCI 지분상품 평가손익"
+    },
+    {
+     "name": "FVOCI 금융자산",
+     "type": "익금불산입",
+     "disposition": "△유보",
+     "amount": 500
+    },
+    {
+     "name": "자기주식처분이익",
+     "type": "익금산입",
+     "disposition": "기타",
+     "amount": 200,
+     "equity_item": "자기주식처분이익"
+    }
+   ],
+   "tax_computation": {
+    "credits_min_tax": 100,
+    "prepaid": {
+     "interim": 800,
+     "withholding": 20
+    }
+   },
+   "reserve_items": [
+    {
+     "name": "대손충당금",
+     "bs_account": "매출채권",
+     "opening": 500,
+     "decrease": 500,
+     "increase": 300,
+     "reversal_schedule": {
+      "2027": 300
+     },
+     "opening_dt": 121,
+     "opening_rate": 0.242
+    },
+    {
+     "name": "감가상각누계액",
+     "bs_account": "유형자산",
+     "opening": 1000,
+     "increase": 400,
+     "reversal_schedule": {
+      "2027": 200,
+      "later": 1200
+     },
+     "opening_dt": 242,
+     "opening_rate": 0.242
+    },
+    {
+     "name": "미수수익",
+     "bs_account": "미수수익",
+     "opening": -80,
+     "decrease": -80,
+     "increase": -100,
+     "reversal_schedule": {
+      "2027": -100
+     },
+     "opening_dt": -19,
+     "opening_rate": 0.242
+    },
+    {
+     "name": "FVOCI 금융자산",
+     "bs_account": "기타포괄손익-공정가치 측정 금융자산",
+     "opening": -1000,
+     "increase": -500,
+     "equity_link": "FVOCI 지분상품 평가손익",
+     "opening_dt": -242,
+     "opening_rate": 0.242
+    }
+   ],
+   "outside_basis": [
+    {
+     "name": "종속회사S",
+     "type": "subsidiary",
+     "opening_difference": -1500,
+     "closing_difference": -2000,
+     "recognize": true,
+     "dividend_history": false,
+     "reason": "2027년 배당 결의 예정",
+     "dividend_exclusion_rate": 0.3
+    }
+   ],
+   "equity_items": [
+    {
+     "name": "FVOCI 지분상품 평가손익",
+     "kind": "OCI",
+     "pretax_change": 500,
+     "reclassifiable": false
+    },
+    {
+     "name": "자기주식처분이익",
+     "kind": "equity"
+    }
+   ],
+   "recoverability": {
+    "method": "full"
+   }
+  }
+ ]
+}

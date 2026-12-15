@@ -1,0 +1,21 @@
+{
+  "meta": {"company": "가상 연결(주)", "standard": "KIFRS", "unit": "천원", "note_no": "26",
+           "consolidated": true, "pillar2": true,
+           "_source": "시험 사례 5: 연결, 외부일시적차이(해외 종속 95% 익금불산입, 관계기업 30%, 미인식 종속기업), 필라2 예외"},
+  "tax_rates": {"deferred": {"default": 0.198}},
+  "periods": [{
+    "label": "당기", "year": 2026, "pretax_income": 1000000,
+    "tax_adjustments": [],
+    "tax_computation": {},
+    "reserve_items": [],
+    "outside_basis": [
+      {"name": "해외종속A", "type": "subsidiary", "opening_difference": 0, "closing_difference": -1000000,
+       "recognize": true, "dividend_exclusion_rate": 0.95, "reason": "2027년 배당 결의 예정"},
+      {"name": "관계기업B", "type": "associate", "opening_difference": 0, "closing_difference": -200000,
+       "recognize": true, "dividend_exclusion_rate": 0.30, "reason": "소멸 시점을 통제할 수 없음"},
+      {"name": "국내종속C", "type": "subsidiary", "opening_difference": 0, "closing_difference": -500000,
+       "recognize": false, "dividend_history": true, "dividend_exclusion_rate": 1.0, "reason": "배당하지 않기로 결정"}
+    ],
+    "recoverability": {"method": "full"}
+  }]
+}

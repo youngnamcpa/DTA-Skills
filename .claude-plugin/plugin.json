@@ -1,0 +1,18 @@
+{
+  "name": "dta-skills",
+  "version": "1.2.0",
+  "description": "세무 서식(세액조정계산서·소득금액조정합계표·자적을표)과 가결산 재무제표로 이연법인세 워킹파일과 법인세 주석(표 1~6) 초안을 만들고 검증한다. K-IFRS 제1012호(종전 제1001호·제1118호 표시 기준) / 일반기업회계기준 제22장. 다시 배포할 때는 출처를 밝힌다(LICENSE.md).",
+  "author": {
+    "name": "김영남"
+  },
+  "repository": "https://github.com/youngnamcpa/DTA-Skills",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "법인세",
+    "이연법인세",
+    "법인세 주석",
+    "K-IFRS",
+    "1012",
+    "1118"
+  ]
+}

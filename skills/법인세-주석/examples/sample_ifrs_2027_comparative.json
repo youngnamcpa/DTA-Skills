@@ -1,0 +1,356 @@
+{
+ "meta": {
+  "company": "샘플주식회사",
+  "standard": "KIFRS",
+  "unit": "백만원",
+  "note_no": "23",
+  "consolidated": false,
+  "pillar2": false,
+  "_source": "스킬 동작 확인용 가상 사례 2개년 (2027 회계연도, 비교 2026). 제1118호 최초 적용 연도의 표시 확인용",
+  "presentation": "auto"
+ },
+ "tax_rates": {
+  "current": {
+   "brackets": [
+    [
+     200000000,
+     0.1
+    ],
+    [
+     20000000000,
+     0.2
+    ],
+    [
+     300000000000,
+     0.22
+    ],
+    [
+     null,
+     0.25
+    ]
+   ],
+   "local_tax": "auto"
+  },
+  "deferred": {
+   "expected_taxable_income": {
+    "default": 10000
+   }
+  }
+ },
+ "periods": [
+  {
+   "label": "전기",
+   "year": 2026,
+   "pretax_income": 10000,
+   "tax_adjustments": [
+    {
+     "name": "기업업무추진비 한도초과",
+     "type": "손금불산입",
+     "disposition": "기타사외유출",
+     "amount": 200
+    },
+    {
+     "name": "전기 대손충당금 한도초과 추인",
+     "type": "손금산입",
+     "disposition": "△유보",
+     "amount": 500
+    },
+    {
+     "name": "대손충당금 한도초과",
+     "type": "손금불산입",
+     "disposition": "유보",
+     "amount": 300
+    },
+    {
+     "name": "감가상각비 한도초과",
+     "type": "손금불산입",
+     "disposition": "유보",
+     "amount": 400
+    },
+    {
+     "name": "전기 미수수익",
+     "type": "익금산입",
+     "disposition": "유보",
+     "amount": 80
+    },
+    {
+     "name": "미수수익",
+     "type": "익금불산입",
+     "disposition": "△유보",
+     "amount": 100
+    },
+    {
+     "name": "수입배당금 익금불산입",
+     "type": "익금불산입",
+     "disposition": "기타",
+     "amount": 150,
+     "pl_permanent": true
+    },
+    {
+     "name": "FVOCI 평가이익(자본 계상분)",
+     "type": "익금산입",
+     "disposition": "기타",
+     "amount": 500,
+     "equity_item": "FVOCI 지분상품 평가손익"
+    },
+    {
+     "name": "FVOCI 금융자산",
+     "type": "익금불산입",
+     "disposition": "△유보",
+     "amount": 500
+    },
+    {
+     "name": "자기주식처분이익",
+     "type": "익금산입",
+     "disposition": "기타",
+     "amount": 200,
+     "equity_item": "자기주식처분이익"
+    }
+   ],
+   "tax_computation": {
+    "credits_min_tax": 100,
+    "prepaid": {
+     "interim": 800,
+     "withholding": 20
+    }
+   },
+   "reserve_items": [
+    {
+     "name": "대손충당금",
+     "bs_account": "매출채권",
+     "opening": 500,
+     "decrease": 500,
+     "increase": 300,
+     "reversal_schedule": {
+      "2027": 300
+     },
+     "opening_dt": 121,
+     "opening_rate": 0.242,
+     "note_label": "매출채권(대손충당금)"
+    },
+    {
+     "name": "감가상각누계액",
+     "bs_account": "유형자산",
+     "opening": 1000,
+     "increase": 400,
+     "reversal_schedule": {
+      "2027": 200,
+      "later": 1200
+     },
+     "opening_dt": 242,
+     "opening_rate": 0.242,
+     "note_label": "유형자산"
+    },
+    {
+     "name": "미수수익",
+     "bs_account": "미수수익",
+     "opening": -80,
+     "decrease": -80,
+     "increase": -100,
+     "reversal_schedule": {
+      "2027": -100
+     },
+     "opening_dt": -19,
+     "opening_rate": 0.242,
+     "note_label": "미수수익"
+    },
+    {
+     "name": "FVOCI 금융자산",
+     "bs_account": "기타포괄손익-공정가치 측정 금융자산",
+     "opening": -1000,
+     "increase": -500,
+     "equity_link": "FVOCI 지분상품 평가손익",
+     "opening_dt": -242,
+     "opening_rate": 0.242,
+     "note_label": "기타포괄손익-공정가치 측정 금융자산"
+    }
+   ],
+   "outside_basis": [
+    {
+     "name": "종속회사S",
+     "type": "subsidiary",
+     "opening_difference": -1500,
+     "closing_difference": -2000,
+     "recognize": false,
+     "dividend_history": false,
+     "reason": "미배당이익은 영구적으로 재투자예정"
+    }
+   ],
+   "equity_items": [
+    {
+     "name": "FVOCI 지분상품 평가손익",
+     "kind": "OCI",
+     "pretax_change": 500,
+     "reclassifiable": false
+    },
+    {
+     "name": "자기주식처분이익",
+     "kind": "equity"
+    }
+   ],
+   "recoverability": {
+    "method": "full"
+   },
+   "col_label": "2026년(전기)"
+  },
+  {
+   "label": "당기",
+   "col_label": "2027년(당기)",
+   "year": 2027,
+   "pretax_income": 11000,
+   "tax_adjustments": [
+    {
+     "name": "기업업무추진비 한도초과",
+     "type": "손금불산입",
+     "disposition": "기타사외유출",
+     "amount": 220
+    },
+    {
+     "name": "전기 대손충당금 한도초과 추인",
+     "type": "손금산입",
+     "disposition": "△유보",
+     "amount": 300
+    },
+    {
+     "name": "대손충당금 한도초과",
+     "type": "손금불산입",
+     "disposition": "유보",
+     "amount": 350
+    },
+    {
+     "name": "감가상각비 한도초과",
+     "type": "손금불산입",
+     "disposition": "유보",
+     "amount": 300
+    },
+    {
+     "name": "전기 미수수익",
+     "type": "익금산입",
+     "disposition": "유보",
+     "amount": 100
+    },
+    {
+     "name": "미수수익",
+     "type": "익금불산입",
+     "disposition": "△유보",
+     "amount": 120
+    },
+    {
+     "name": "수입배당금 익금불산입",
+     "type": "익금불산입",
+     "disposition": "기타",
+     "amount": 160,
+     "pl_permanent": true
+    },
+    {
+     "name": "FVOCI 평가이익(자본 계상분)",
+     "type": "익금산입",
+     "disposition": "기타",
+     "amount": 300,
+     "equity_item": "FVOCI 지분상품 평가손익"
+    },
+    {
+     "name": "FVOCI 금융자산",
+     "type": "익금불산입",
+     "disposition": "△유보",
+     "amount": 300
+    }
+   ],
+   "tax_computation": {
+    "credits_min_tax": 120,
+    "prepaid": {
+     "interim": 900,
+     "withholding": 25
+    }
+   },
+   "reserve_items": [
+    {
+     "name": "대손충당금",
+     "bs_account": "매출채권",
+     "note_label": "매출채권(대손충당금)",
+     "opening": 300,
+     "decrease": 300,
+     "increase": 350,
+     "reversal_schedule": {
+      "2028": 350
+     }
+    },
+    {
+     "name": "감가상각누계액",
+     "bs_account": "유형자산",
+     "note_label": "유형자산",
+     "opening": 1400,
+     "increase": 300,
+     "reversal_schedule": {
+      "2028": 200,
+      "later": 1500
+     }
+    },
+    {
+     "name": "미수수익",
+     "bs_account": "미수수익",
+     "note_label": "미수수익",
+     "opening": -100,
+     "decrease": -100,
+     "increase": -120,
+     "reversal_schedule": {
+      "2028": -120
+     }
+    },
+    {
+     "name": "FVOCI 금융자산",
+     "bs_account": "기타포괄손익-공정가치 측정 금융자산",
+     "note_label": "기타포괄손익-공정가치 측정 금융자산",
+     "opening": -1500,
+     "increase": -300,
+     "equity_link": "FVOCI 지분상품 평가손익"
+    }
+   ],
+   "outside_basis": [
+    {
+     "name": "종속회사S",
+     "type": "subsidiary",
+     "opening_difference": -2000,
+     "closing_difference": -2300,
+     "recognize": false,
+     "dividend_history": false,
+     "reason": "미배당이익은 영구적으로 재투자예정"
+    }
+   ],
+   "equity_items": [
+    {
+     "name": "FVOCI 지분상품 평가손익",
+     "kind": "OCI",
+     "pretax_change": 300,
+     "reclassifiable": false,
+     "note_label": "기타포괄손익-공정가치 측정 금융자산 평가손익"
+    },
+    {
+     "name": "자기주식처분이익",
+     "kind": "equity"
+    }
+   ],
+   "recoverability": {
+    "method": "full"
+   },
+   "tax_fx_pl": 3,
+   "mpm": {
+    "name": "조정영업이익",
+    "subtotal": "영업이익",
+    "subtotal_amount": 11800,
+    "items": [
+     {
+      "name": "구조조정비용",
+      "amount": 400,
+      "method": "statutory"
+     },
+     {
+      "name": "영업권 손상차손",
+      "amount": 250,
+      "deductible": false
+     }
+    ]
+   }
+  }
+ ]
+}

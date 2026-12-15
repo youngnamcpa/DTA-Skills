@@ -1,0 +1,12 @@
+{
+  "meta": {"company": "가상 경계(주)", "standard": "KIFRS", "unit": "원", "note_no": "25",
+           "_source": "시험 사례 2: 과세표준이 정확히 200억원(20% 구간 상한)"},
+  "tax_rates": {"deferred": {"default": 0.209}},
+  "periods": [{
+    "label": "당기", "year": 2026, "pretax_income": 20000000000,
+    "tax_adjustments": [],
+    "tax_computation": {},
+    "reserve_items": [],
+    "recoverability": {"method": "full"}
+  }]
+}

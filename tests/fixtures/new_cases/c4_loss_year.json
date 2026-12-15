@@ -1,0 +1,21 @@
+{
+  "meta": {"company": "가상 적자(주)", "standard": "KIFRS", "unit": "천원", "note_no": "22",
+           "_source": "시험 사례 4: 당기 결손, 최근 결손 이력, 가산할 차이 한도까지만 인식"},
+  "tax_rates": {"deferred": {"default": 0.198}},
+  "periods": [{
+    "label": "당기", "year": 2026, "pretax_income": -500000,
+    "tax_adjustments": [
+      {"name": "재고자산평가손실", "type": "손금불산입", "disposition": "유보", "amount": 100000, "reserve_item": "재고자산평가충당금"},
+      {"name": "미수수익", "type": "익금불산입", "disposition": "△유보", "amount": 50000, "reserve_item": "미수수익"}
+    ],
+    "tax_computation": {},
+    "reserve_items": [
+      {"name": "재고자산평가충당금", "bs_account": "재고자산", "opening": 0, "increase": 100000, "reversal_schedule": {"2027": 100000}, "opening_dt": 0},
+      {"name": "미수수익", "bs_account": "미수수익", "opening": 0, "increase": -50000, "reversal_schedule": {"2027": -50000}, "opening_dt": 0}
+    ],
+    "loss_carryforwards": [{"year_incurred": 2025, "opening": 300000, "expiry_year": 2040}],
+    "nol_opening_dt": 0,
+    "recent_losses_3y": true,
+    "recoverability": {"method": "limited_to_dtl"}
+  }]
+}

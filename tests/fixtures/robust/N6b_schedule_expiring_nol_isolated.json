@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "company": "샘플주식회사",
+  "standard": "KIFRS",
+  "unit": "백만원",
+  "note_no": "23",
+  "consolidated": false,
+  "pillar2": false,
+  "_source": "스킬 동작 확인용 가상 사례 (2026 누진세율 + 지방세, FVOCI, 자기주식처분이익, R&D 세액공제, 세율변경, outside basis 미인식)"
+ },
+ "tax_rates": {
+  "current": {
+   "brackets": [
+    [
+     200000000,
+     0.1
+    ],
+    [
+     20000000000,
+     0.2
+    ],
+    [
+     300000000000,
+     0.22
+    ],
+    [
+     null,
+     0.25
+    ]
+   ],
+   "local_tax": "auto"
+  },
+  "deferred": {
+   "expected_taxable_income": {
+    "default": 10000
+   }
+  }
+ },
+ "periods": [
+  {
+   "label": "당기",
+   "year": 2026,
+   "pretax_income": 0,
+   "tax_adjustments": [],
+   "tax_computation": {
+    "credits_min_tax": 100,
+    "prepaid": {
+     "interim": 800,
+     "withholding": 20
+    }
+   },
+   "reserve_items": [],
+   "outside_basis": [],
+   "equity_items": [],
+   "recoverability": {
+    "method": "schedule",
+    "future_taxable_income": {
+     "2027": 0,
+     "later": 5000
+    }
+   },
+   "loss_carryforwards": [
+    {
+     "year_incurred": 2012,
+     "opening": 1000,
+     "expiry_year": 2027
+    }
+   ],
+   "nol_opening_dt": 217.8
+  }
+ ]
+}

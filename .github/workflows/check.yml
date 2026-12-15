@@ -1,0 +1,41 @@
+name: check
+
+# 넘기면 안 되는 것이 섞였는지, 엔진 수정이 책의 숫자를 바꿨는지 본다.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  scrub:
+    name: 배포 전 점검
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      # 이름 목록은 저장소에 없다(로컬 전용). 여기서는 나머지 검사만 돌린다
+      - name: 점검
+        run: python tools/배포전_점검.py --no-names-ok
+
+  test:
+    name: 테스트 (${{ matrix.os }}, py${{ matrix.python }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.10", "3.12"]
+    env:
+      PYTHONIOENCODING: utf-8
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: 의존성
+        run: pip install pytest openpyxl
+      - name: 테스트
+        run: python -m pytest -q tests

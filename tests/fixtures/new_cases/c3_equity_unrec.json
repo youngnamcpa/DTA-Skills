@@ -1,0 +1,30 @@
+{
+  "meta": {"company": "가상 자본반영(주)", "standard": "KIFRS", "unit": "천원", "note_no": "24",
+           "_source": "시험 사례 3: OCI(재분류 있음·없음), 자기주식처분이익 당기법인세, 미인식 차감할 차이"},
+  "tax_rates": {"deferred": {"expected_taxable_income": {"default": 1000000}}},
+  "periods": [{
+    "label": "당기", "year": 2026, "pretax_income": 1000000,
+    "tax_adjustments": [
+      {"name": "FVOCI 채무상품 평가이익", "type": "익금산입", "disposition": "기타", "amount": 100000, "equity_item": "FVOCI 채무상품 평가손익"},
+      {"name": "FVOCI 금융자산", "type": "익금불산입", "disposition": "△유보", "amount": 100000, "reserve_item": "FVOCI 금융자산"},
+      {"name": "토지 재평가이익", "type": "익금산입", "disposition": "기타", "amount": 200000, "equity_item": "재평가잉여금"},
+      {"name": "토지 재평가", "type": "익금불산입", "disposition": "△유보", "amount": 200000, "reserve_item": "토지"},
+      {"name": "자기주식처분이익", "type": "익금산입", "disposition": "기타", "amount": 50000, "equity_item": "자기주식처분이익"},
+      {"name": "종속기업투자주식 손상차손", "type": "손금불산입", "disposition": "유보", "amount": 300000, "reserve_item": "종속기업투자주식"}
+    ],
+    "tax_computation": {"prepaid": {"interim": 100000}},
+    "reserve_items": [
+      {"name": "FVOCI 금융자산", "bs_account": "기타포괄손익-공정가치 측정 금융자산", "opening": 0, "increase": -100000,
+       "reversal_schedule": {"2028": -100000}, "equity_link": "FVOCI 채무상품 평가손익", "opening_dt": 0},
+      {"name": "토지", "bs_account": "토지", "opening": 0, "increase": -200000, "equity_link": "재평가잉여금", "opening_dt": 0},
+      {"name": "종속기업투자주식", "bs_account": "종속기업투자", "opening": 0, "increase": 300000, "opening_dt": 0}
+    ],
+    "equity_items": [
+      {"name": "FVOCI 채무상품 평가손익", "kind": "OCI", "pretax_change": 100000, "reclassifiable": true},
+      {"name": "재평가잉여금", "kind": "OCI", "pretax_change": 200000, "reclassifiable": false},
+      {"name": "자기주식처분이익", "kind": "equity"}
+    ],
+    "recoverability": {"method": "manual", "unrecognized_temp": {"종속기업투자주식": 300000},
+                       "unrecognized_reason": {"종속기업투자주식": "처분 계획이 없어 예측 가능한 미래에 소멸하지 않음"}}
+  }]
+}

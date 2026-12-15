@@ -1,0 +1,288 @@
+{
+ "company": "Black Mamba Tech(주) 제12기 — 실전 테스트 1 자료 1~3",
+ "unit": "원",
+ "reserve_statement": {
+  "rows": [
+   {
+    "name": "감가상각비 한도초과",
+    "opening": 9920000000,
+    "decrease": 1120000000,
+    "increase": 2560000000,
+    "closing": 11360000000
+   },
+   {
+    "name": "대손충당금 한도초과",
+    "opening": 1280000000,
+    "decrease": 1280000000,
+    "increase": 1440000000,
+    "closing": 1440000000
+   },
+   {
+    "name": "퇴직급여충당부채 한도초과",
+    "opening": 22800000000,
+    "decrease": 1840000000,
+    "increase": 3600000000,
+    "closing": 24560000000
+   },
+   {
+    "name": "재고자산평가손실 부인",
+    "opening": 1200000000,
+    "decrease": 1200000000,
+    "increase": 1200000000,
+    "closing": 1200000000
+   },
+   {
+    "name": "미지급연차수당",
+    "opening": 1560000000,
+    "decrease": 1560000000,
+    "increase": 1680000000,
+    "closing": 1680000000
+   },
+   {
+    "name": "제품보증충당부채",
+    "opening": 1440000000,
+    "decrease": 720000000,
+    "increase": 1280000000,
+    "closing": 2000000000
+   },
+   {
+    "name": "종속기업투자주식 손상차손 부인",
+    "opening": 6400000000,
+    "decrease": 0,
+    "increase": 0,
+    "closing": 6400000000
+   },
+   {
+    "name": "미수수익",
+    "opening": -720000000,
+    "decrease": -720000000,
+    "increase": -960000000,
+    "closing": -960000000
+   },
+   {
+    "name": "개발비",
+    "opening": -3360000000,
+    "decrease": -1440000000,
+    "increase": -2880000000,
+    "closing": -4800000000
+   },
+   {
+    "name": "상환전환우선주",
+    "opening": 8000000000,
+    "decrease": 0,
+    "increase": 0,
+    "closing": 8000000000
+   },
+   {
+    "name": "토지 재평가",
+    "opening": 0,
+    "decrease": 0,
+    "increase": -14400000000,
+    "closing": -14400000000
+   },
+   {
+    "name": "기타포괄손익-공정가치 측정 금융자산",
+    "opening": -1600000000,
+    "decrease": -1600000000,
+    "increase": -4000000000,
+    "closing": -4000000000
+   },
+   {
+    "name": "전환사채 전환권대가",
+    "opening": 0,
+    "decrease": 0,
+    "increase": -2400000000,
+    "closing": -2400000000
+   }
+  ],
+  "total": {
+   "opening": 46920000000,
+   "decrease": 3960000000,
+   "increase": -12880000000,
+   "closing": 30080000000
+  }
+ },
+ "adjustment_summary": {
+  "add": [
+   {
+    "name": "법인세등",
+    "amount": 5375144000,
+    "disposition": "기타사외유출"
+   },
+   {
+    "name": "감가상각비 한도초과(당기)",
+    "amount": 2560000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "대손충당금 한도초과(당기)",
+    "amount": 1440000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "퇴직급여충당부채 한도초과(당기)",
+    "amount": 3600000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "재고자산평가손실(당기)",
+    "amount": 1200000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "미지급연차수당(당기)",
+    "amount": 1680000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "제품보증충당부채(당기)",
+    "amount": 1280000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "미수수익(전기)",
+    "amount": 720000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "개발비(전기)",
+    "amount": 1440000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "FVOCI 평가이익(전기)",
+    "amount": 1600000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "토지재평가이익",
+    "amount": 14400000000,
+    "disposition": "기타"
+   },
+   {
+    "name": "FVOCI 평가이익(당기)",
+    "amount": 4000000000,
+    "disposition": "기타"
+   },
+   {
+    "name": "전환권대가",
+    "amount": 2400000000,
+    "disposition": "기타"
+   },
+   {
+    "name": "자기주식처분이익",
+    "amount": 1600000000,
+    "disposition": "기타"
+   },
+   {
+    "name": "주식보상비용",
+    "amount": 1200000000,
+    "disposition": "기타"
+   },
+   {
+    "name": "기업업무추진비 한도초과",
+    "amount": 760000000,
+    "disposition": "기타사외유출"
+   },
+   {
+    "name": "벌과금·과태료",
+    "amount": 96000000,
+    "disposition": "기타사외유출"
+   },
+   {
+    "name": "업무무관자산 지급이자",
+    "amount": 304000000,
+    "disposition": "기타사외유출"
+   },
+   {
+    "name": "업무용승용차 관련비용 한도초과",
+    "amount": 480000000,
+    "disposition": "기타사외유출"
+   }
+  ],
+  "deduct": [
+   {
+    "name": "감가상각비 한도초과(전기)",
+    "amount": 1120000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "대손충당금 한도초과(전기)",
+    "amount": 1280000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "퇴직급여충당부채 한도초과(전기)",
+    "amount": 1840000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "재고자산평가손실(전기)",
+    "amount": 1200000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "미지급연차수당(전기)",
+    "amount": 1560000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "제품보증충당부채(전기)",
+    "amount": 720000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "미수수익(당기)",
+    "amount": 960000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "개발비(당기)",
+    "amount": 2880000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "토지재평가이익",
+    "amount": 14400000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "FVOCI 평가이익(당기)",
+    "amount": 4000000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "전환권대가",
+    "amount": 2400000000,
+    "disposition": "유보"
+   },
+   {
+    "name": "FVOCI 평가이익(전기)",
+    "amount": 1600000000,
+    "disposition": "기타"
+   },
+   {
+    "name": "수입배당금 익금불산입",
+    "amount": 680000000,
+    "disposition": "기타"
+   }
+  ],
+  "add_total": 46135144000,
+  "deduct_total": 34640000000
+ },
+ "tax_return": {
+  "net_income": 28224856000,
+  "add": 46135144000,
+  "deduct": 34640000000,
+  "adjusted_income": 39720000000,
+  "donation_excess": 2560000000,
+  "income": 42280000000,
+  "loss_carryforward": 9600000000,
+  "tax_base": 32680000000,
+  "computed_tax": 6769600000,
+  "credits_min_tax": 3048000000,
+  "total_tax": 3721600000,
+  "prepaid_total": 2496000000,
+  "payable": 1225600000
+ }
+}

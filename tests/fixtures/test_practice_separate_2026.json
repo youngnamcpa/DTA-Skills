@@ -1,0 +1,577 @@
+{
+ "meta": {
+  "company": "Black Mamba Tech(주)",
+  "standard": "KIFRS",
+  "unit": "천원",
+  "note_no": "25",
+  "consolidated": false,
+  "sme_special": false,
+  "pillar2": false,
+  "discontinued": false
+ },
+ "tax_rates": {
+  "current": {
+   "local_tax": "auto"
+  },
+  "deferred": {
+   "by_year": {
+    "2027": 0.2255,
+    "2028": 0.2255,
+    "2029": 0.2255
+   },
+   "default": 0.2304
+  }
+ },
+ "periods": [
+  {
+   "label": "당기",
+   "year": 2026,
+   "pretax_income": 33600000,
+   "tax_adjustments": [
+    {
+     "name": "감가상각비 한도초과(당기)",
+     "type": "손금불산입",
+     "disposition": "유보",
+     "amount": 2560000,
+     "reserve_item": "감가상각비 한도초과"
+    },
+    {
+     "name": "대손충당금 한도초과(당기)",
+     "type": "손금불산입",
+     "disposition": "유보",
+     "amount": 1440000,
+     "reserve_item": "대손충당금 한도초과"
+    },
+    {
+     "name": "퇴직급여충당부채 한도초과(당기)",
+     "type": "손금불산입",
+     "disposition": "유보",
+     "amount": 3600000,
+     "reserve_item": "퇴직급여충당부채 한도초과"
+    },
+    {
+     "name": "재고자산평가손실(당기)",
+     "type": "손금불산입",
+     "disposition": "유보",
+     "amount": 1200000,
+     "reserve_item": "재고자산평가손실 부인"
+    },
+    {
+     "name": "미지급연차수당(당기)",
+     "type": "손금불산입",
+     "disposition": "유보",
+     "amount": 1680000,
+     "reserve_item": "미지급연차수당"
+    },
+    {
+     "name": "제품보증충당부채(당기)",
+     "type": "손금불산입",
+     "disposition": "유보",
+     "amount": 1280000,
+     "reserve_item": "제품보증충당부채"
+    },
+    {
+     "name": "미수수익(전기)",
+     "type": "익금산입",
+     "disposition": "유보",
+     "amount": 720000,
+     "reserve_item": "미수수익"
+    },
+    {
+     "name": "개발비(전기)",
+     "type": "손금불산입",
+     "disposition": "유보",
+     "amount": 1440000,
+     "reserve_item": "개발비"
+    },
+    {
+     "name": "FVOCI 평가이익(전기)",
+     "type": "익금산입",
+     "disposition": "유보",
+     "amount": 1600000,
+     "reserve_item": "기타포괄손익-공정가치 측정 금융자산"
+    },
+    {
+     "name": "토지재평가이익",
+     "type": "익금산입",
+     "disposition": "기타",
+     "amount": 14400000,
+     "equity_item": "재평가잉여금",
+     "reserve_item": "토지 재평가"
+    },
+    {
+     "name": "FVOCI 평가이익(당기)",
+     "type": "익금산입",
+     "disposition": "기타",
+     "amount": 4000000,
+     "equity_item": "FVOCI 채무상품 평가손익",
+     "reserve_item": "기타포괄손익-공정가치 측정 금융자산"
+    },
+    {
+     "name": "전환권대가",
+     "type": "익금산입",
+     "disposition": "기타",
+     "amount": 2400000,
+     "equity_item": "전환권대가",
+     "reserve_item": "전환사채 전환권대가"
+    },
+    {
+     "name": "자기주식처분이익",
+     "type": "익금산입",
+     "disposition": "기타",
+     "amount": 1600000,
+     "equity_item": "자기주식처분이익"
+    },
+    {
+     "name": "주식보상비용",
+     "type": "손금불산입",
+     "disposition": "기타",
+     "amount": 1200000,
+     "pl_permanent": true
+    },
+    {
+     "name": "기업업무추진비 한도초과",
+     "type": "손금불산입",
+     "disposition": "기타사외유출",
+     "amount": 760000
+    },
+    {
+     "name": "벌과금·과태료",
+     "type": "손금불산입",
+     "disposition": "기타사외유출",
+     "amount": 96000
+    },
+    {
+     "name": "업무무관자산 지급이자",
+     "type": "손금불산입",
+     "disposition": "기타사외유출",
+     "amount": 304000
+    },
+    {
+     "name": "업무용승용차 관련비용 한도초과",
+     "type": "손금불산입",
+     "disposition": "기타사외유출",
+     "amount": 480000
+    },
+    {
+     "name": "감가상각비 한도초과(전기)",
+     "type": "손금산입",
+     "disposition": "△유보",
+     "amount": 1120000,
+     "reserve_item": "감가상각비 한도초과"
+    },
+    {
+     "name": "대손충당금 한도초과(전기)",
+     "type": "손금산입",
+     "disposition": "△유보",
+     "amount": 1280000,
+     "reserve_item": "대손충당금 한도초과"
+    },
+    {
+     "name": "퇴직급여충당부채 한도초과(전기)",
+     "type": "손금산입",
+     "disposition": "△유보",
+     "amount": 1840000,
+     "reserve_item": "퇴직급여충당부채 한도초과"
+    },
+    {
+     "name": "재고자산평가손실(전기)",
+     "type": "손금산입",
+     "disposition": "△유보",
+     "amount": 1200000,
+     "reserve_item": "재고자산평가손실 부인"
+    },
+    {
+     "name": "미지급연차수당(전기)",
+     "type": "손금산입",
+     "disposition": "△유보",
+     "amount": 1560000,
+     "reserve_item": "미지급연차수당"
+    },
+    {
+     "name": "제품보증충당부채(전기)",
+     "type": "손금산입",
+     "disposition": "△유보",
+     "amount": 720000,
+     "reserve_item": "제품보증충당부채"
+    },
+    {
+     "name": "미수수익(당기)",
+     "type": "익금불산입",
+     "disposition": "△유보",
+     "amount": 960000,
+     "reserve_item": "미수수익"
+    },
+    {
+     "name": "개발비(당기)",
+     "type": "손금산입",
+     "disposition": "△유보",
+     "amount": 2880000,
+     "reserve_item": "개발비"
+    },
+    {
+     "name": "토지재평가이익",
+     "type": "손금산입",
+     "disposition": "△유보",
+     "amount": 14400000,
+     "reserve_item": "토지 재평가"
+    },
+    {
+     "name": "FVOCI 평가이익(당기)",
+     "type": "손금산입",
+     "disposition": "△유보",
+     "amount": 4000000,
+     "reserve_item": "기타포괄손익-공정가치 측정 금융자산"
+    },
+    {
+     "name": "전환권대가",
+     "type": "손금산입",
+     "disposition": "△유보",
+     "amount": 2400000,
+     "reserve_item": "전환사채 전환권대가"
+    },
+    {
+     "name": "FVOCI 평가이익(전기)",
+     "type": "익금불산입",
+     "disposition": "기타",
+     "amount": 1600000,
+     "equity_item": "FVOCI 채무상품 평가손익",
+     "reserve_item": "기타포괄손익-공정가치 측정 금융자산"
+    },
+    {
+     "name": "수입배당금 익금불산입",
+     "type": "익금불산입",
+     "disposition": "기타",
+     "amount": 680000,
+     "pl_permanent": true
+    }
+   ],
+   "tax_computation": {
+    "donation_excess": 2560000,
+    "nol_limit_ratio": 0.8,
+    "credits_min_tax": 3048000.0,
+    "rural_special_tax": 321600.0,
+    "prepaid": {
+     "interim": 2400000,
+     "withholding": 96000
+    }
+   },
+   "prior_year_adjustment": {
+    "amount": 360000,
+    "cause": "permanent",
+    "settled": "cash"
+   },
+   "reserve_items": [
+    {
+     "name": "대손충당금 한도초과",
+     "opening": 1280000,
+     "decrease": 1280000,
+     "increase": 1440000,
+     "reversal_schedule": {
+      "2027": 1440000
+     },
+     "classification": "비유동",
+     "opening_dt": 285184,
+     "opening_rate": 0.2228,
+     "note_label": "대손충당금"
+    },
+    {
+     "name": "재고자산평가손실 부인",
+     "opening": 1200000,
+     "decrease": 1200000,
+     "increase": 1200000,
+     "reversal_schedule": {
+      "2027": 1200000
+     },
+     "classification": "비유동",
+     "opening_dt": 267360,
+     "opening_rate": 0.2228,
+     "note_label": "재고자산"
+    },
+    {
+     "name": "미지급연차수당",
+     "opening": 1560000,
+     "decrease": 1560000,
+     "increase": 1680000,
+     "reversal_schedule": {
+      "2027": 1680000
+     },
+     "classification": "비유동",
+     "opening_dt": 347568,
+     "opening_rate": 0.2228,
+     "note_label": "미지급비용"
+    },
+    {
+     "name": "제품보증충당부채",
+     "opening": 1440000,
+     "decrease": 720000,
+     "increase": 1280000,
+     "reversal_schedule": {
+      "2027": 1040000,
+      "2028": 960000
+     },
+     "classification": "비유동",
+     "opening_dt": 320832,
+     "opening_rate": 0.2228,
+     "note_label": "제품보증충당부채"
+    },
+    {
+     "name": "퇴직급여충당부채 한도초과",
+     "opening": 22800000,
+     "decrease": 1840000,
+     "increase": 3600000,
+     "reversal_schedule": {
+      "2027": 1600000,
+      "2028": 3200000,
+      "later": 19760000
+     },
+     "classification": "비유동",
+     "opening_dt": 5079840,
+     "opening_rate": 0.2228,
+     "note_label": "퇴직급여충당부채",
+     "opening_reversal_schedule": {
+      "2027": 4800000,
+      "later": 18000000
+     }
+    },
+    {
+     "name": "감가상각비 한도초과",
+     "opening": 9920000,
+     "decrease": 1120000,
+     "increase": 2560000,
+     "reversal_schedule": {
+      "later": 11360000
+     },
+     "classification": "비유동",
+     "opening_dt": 2210176,
+     "opening_rate": 0.2228,
+     "note_label": "유형자산(감가상각비)"
+    },
+    {
+     "name": "종속기업투자주식 손상차손 부인",
+     "opening": 6400000,
+     "decrease": 0,
+     "increase": 0,
+     "reversal_schedule": {
+      "later": 6400000
+     },
+     "classification": "비유동",
+     "opening_dt": 0,
+     "opening_rate": 0.2228,
+     "note_label": "종속기업투자"
+    },
+    {
+     "name": "주식기준보상",
+     "opening": 0,
+     "decrease": 0,
+     "increase": 4480000,
+     "reversal_schedule": {
+      "2027": 1440000,
+      "2028": 3040000
+     },
+     "classification": "비유동",
+     "opening_dt": 0,
+     "opening_rate": 0.2228,
+     "outside_yubo": true,
+     "sbp_cumulative_cost": 3200000,
+     "sbp_equity_item": "주식선택권",
+     "note_label": "주식선택권",
+     "sbp_equity_label": "주식선택권 (누적 보상원가 초과분)"
+    },
+    {
+     "name": "미수수익",
+     "opening": -720000,
+     "decrease": -720000,
+     "increase": -960000,
+     "reversal_schedule": {
+      "2027": -960000
+     },
+     "classification": "비유동",
+     "opening_dt": -160416,
+     "opening_rate": 0.2228,
+     "note_label": "미수수익"
+    },
+    {
+     "name": "개발비",
+     "opening": -3360000,
+     "decrease": -1440000,
+     "increase": -2880000,
+     "reversal_schedule": {
+      "later": -4800000
+     },
+     "classification": "비유동",
+     "opening_dt": -748608,
+     "opening_rate": 0.2228,
+     "note_label": "무형자산(개발비)"
+    },
+    {
+     "name": "감가상각의제",
+     "opening": 0,
+     "decrease": 0,
+     "increase": -1440000,
+     "reversal_schedule": {
+      "later": -1440000
+     },
+     "classification": "비유동",
+     "opening_dt": 0,
+     "opening_rate": 0.2228,
+     "outside_yubo": true,
+     "note_label": "유형자산(감가상각의제)",
+     "recon_label": "감가상각의제"
+    },
+    {
+     "name": "토지 재평가",
+     "opening": 0,
+     "decrease": 0,
+     "increase": -14400000,
+     "reversal_schedule": {
+      "later": -14400000
+     },
+     "classification": "비유동",
+     "opening_dt": 0,
+     "opening_rate": 0.2228,
+     "equity_link": "재평가잉여금",
+     "note_label": "토지"
+    },
+    {
+     "name": "기타포괄손익-공정가치 측정 금융자산",
+     "opening": -1600000,
+     "decrease": -1600000,
+     "increase": -4000000,
+     "reversal_schedule": {
+      "2028": -4000000
+     },
+     "classification": "비유동",
+     "opening_dt": -356480,
+     "opening_rate": 0.2228,
+     "equity_link": "FVOCI 채무상품 평가손익",
+     "note_label": "기타포괄손익-공정가치 측정 금융자산"
+    },
+    {
+     "name": "전환사채 전환권대가",
+     "opening": 0,
+     "decrease": 0,
+     "increase": -2400000,
+     "reversal_schedule": {
+      "2027": -440000,
+      "2028": -940000,
+      "later": -1020000
+     },
+     "classification": "비유동",
+     "opening_dt": 0,
+     "opening_rate": 0.2228,
+     "equity_link": "전환권대가",
+     "note_label": "전환사채"
+    },
+    {
+     "name": "상환전환우선주",
+     "opening": 8000000,
+     "decrease": 0,
+     "increase": 0,
+     "reversal_schedule": {
+      "later": 8000000
+     },
+     "classification": "비유동",
+     "opening_dt": 0,
+     "opening_rate": 0.2228,
+     "exclude": true,
+     "note_label": "상환전환우선주"
+    }
+   ],
+   "loss_carryforwards": [
+    {
+     "year_incurred": 2023,
+     "opening": 9600000,
+     "expiry_year": 2038
+    }
+   ],
+   "nol_opening_dt": 2138880,
+   "credit_opening_dt": 0,
+   "credit_carryforwards": [
+    {
+     "name": "연구인력개발비 세액공제",
+     "opening": 0,
+     "incurred": 1440000,
+     "used": 1440000,
+     "expiry_year": 2036,
+     "expected_use": {
+      "2027": 0
+     }
+    },
+    {
+     "name": "통합투자세액공제",
+     "opening": 0,
+     "incurred": 2000000,
+     "used": 1608000.0,
+     "expiry_year": 2036,
+     "rural_special_tax_rate": 0.2,
+     "expected_use": {
+      "2027": 392000.0
+     }
+    }
+   ],
+   "equity_items": [
+    {
+     "name": "재평가잉여금",
+     "kind": "OCI",
+     "pretax_change": 14400000,
+     "reclassifiable": false,
+     "note_label": "토지 재평가"
+    },
+    {
+     "name": "FVOCI 채무상품 평가손익",
+     "kind": "OCI",
+     "pretax_change": 2400000,
+     "reclassifiable": true,
+     "note_label": "기타포괄손익-공정가치 측정 금융자산 평가손익"
+    },
+    {
+     "name": "전환권대가",
+     "kind": "equity",
+     "note_label": "전환사채 전환권대가"
+    },
+    {
+     "name": "주식선택권",
+     "kind": "equity",
+     "note_label": "주식선택권 (누적 보상원가 초과분)"
+    },
+    {
+     "name": "자기주식처분이익",
+     "kind": "equity",
+     "note_label": "자기주식처분이익"
+    }
+   ],
+   "recoverability": {
+    "method": "manual",
+    "unrecognized_temp": {
+     "종속기업투자주식 손상차손 부인": 6400000
+    },
+    "unrecognized_nol": 0,
+    "unrecognized_credits": 0,
+    "unrecognized_reason": {
+     "종속기업투자주식 손상차손 부인": "처분 계획이 없어 예측 가능한 미래에 소멸하지 않음"
+    },
+    "unrecognized_other": [
+     {
+      "name": "기부금 한도초과 이월액",
+      "amount": 2560000,
+      "expiry": "2036년",
+      "reason": "이월공제 기한 안에 공제 여력이 생길지 불확실"
+     }
+    ],
+    "unrecognized_label": {
+     "종속기업투자주식 손상차손 부인": "종속기업투자"
+    },
+    "narrative": "회사는 차감할 일시적차이 등이 소멸할 기간에 과세소득이 충분할 것으로 예상되는 범위에서 이연법인세자산을 인식하였습니다. 보고기간말 현재 차감할 일시적차이 등이 가산할 일시적차이를 초과하므로 재무상태표의 이연법인세자산 {net}은 미래 과세소득이 있어야 실현됩니다. 회사는 2027년부터 2029년까지 연 28,000,000천원, 2030년 이후 연 40,000,000천원의 과세표준을 예상하고 있어 실현가능성이 높다고 판단하였습니다. 당기말 현재 이연법인세자산으로 인식하지 않은 차감할 일시적차이 등은 다음과 같습니다.",
+    "unrecognized_footnote": {
+     "종속기업투자주식 손상차손 부인": "종속기업투자와 관련한 차감할 일시적차이는 처분 계획이 없어 예측 가능한 미래에 소멸할 가능성이 높지 않으므로 이연법인세자산을 인식하지 않았습니다."
+    }
+   },
+   "reported": {
+    "income_tax_expense": 5375144,
+    "net_deferred_tax": 4581314
+   },
+   "col_label": "제12기(당기)"
+  }
+ ]
+}
